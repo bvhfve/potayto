@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.bvhfve.potayto.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"refmap": "potayto.refmap.json",
+	"mixins": [
+		"WorldChunkMixin"
+	],
+	"client": [
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

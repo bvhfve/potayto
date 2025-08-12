@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "potayto",
+	"version": "${version}",
+	"name": "Potayto",
+	"description": "Adds the Floatater block from the Poisonous Potato snapshot",
+	"authors": [
+		"bvhfve"
+	],
+	"contact": {
+		"homepage": "https://github.com/bvhfve/potayto",
+		"sources": "https://github.com/bvhfve/potayto"
+	},
+	"license": "MIT",
+	"icon": "assets/potayto/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.bvhfve.potayto.Potayto"
+		],
+		"client": [
+			"com.bvhfve.potayto.PotaytoClient"
+		]
+	},
+	"mixins": [
+		"potayto.mixins.json"
+	],
+	"accessWidener": "potayto.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": ">=0.119.3"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

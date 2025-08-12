@@ -1,0 +1,42 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "potayto:block/floatater_side",
+    "east": "potayto:block/floatater_side",
+    "north": "potayto:block/floatater_front",
+    "particle": "potayto:block/floatater_front",
+    "south": "potayto:block/floatater_back",
+    "up": "potayto:block/floatater_side",
+    "west": "potayto:block/floatater_side"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 16, 16],
+      "faces": {
+        "down": {
+          "texture": "#down",
+          "rotation": 180
+        },
+        "up": {
+          "texture": "#up",
+          "rotation": 0
+        },
+        "north": {
+          "texture": "#north"
+        },
+        "south": {
+          "texture": "#south"
+        },
+        "west": {
+          "texture": "#west",
+          "rotation": 90
+        },
+        "east": {
+          "texture": "#east",
+          "rotation": 270
+        }
+      }
+    }
+  ]
+}

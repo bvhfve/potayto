@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "facing=down,powered=false": {
+      "model": "potayto:block/floatater",
+      "x": 90
+    },
+    "facing=down,powered=true": {
+      "model": "potayto:block/floatater_powered",
+      "x": 90
+    },
+    "facing=east,powered=false": {
+      "model": "potayto:block/floatater",
+      "y": 90
+    },
+    "facing=east,powered=true": {
+      "model": "potayto:block/floatater_powered",
+      "y": 90
+    },
+    "facing=north,powered=false": {
+      "model": "potayto:block/floatater"
+    },
+    "facing=north,powered=true": {
+      "model": "potayto:block/floatater_powered"
+    },
+    "facing=south,powered=false": {
+      "model": "potayto:block/floatater",
+      "y": 180
+    },
+    "facing=south,powered=true": {
+      "model": "potayto:block/floatater_powered",
+      "y": 180
+    },
+    "facing=up,powered=false": {
+      "model": "potayto:block/floatater",
+      "x": 270
+    },
+    "facing=up,powered=true": {
+      "model": "potayto:block/floatater_powered",
+      "x": 270
+    },
+    "facing=west,powered=false": {
+      "model": "potayto:block/floatater",
+      "y": 270
+    },
+    "facing=west,powered=true": {
+      "model": "potayto:block/floatater_powered",
+      "y": 270
+    }
+  }
+}
